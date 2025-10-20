@@ -1,2 +1,4 @@
 # LearningGit
-Lerning to use git for first time.
+Learning to use git for first time.
+<br>
+It is my first learning task.
